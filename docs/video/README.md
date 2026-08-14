@@ -1,3 +1,3 @@
-# Demo video checklist
+# Demo video
 
-`demo.mp4`, 60s: 0-10s start session + live bounding boxes, 10-30s trigger a phone-use and a sleep-detection event, 30-60s dashboard timeline + PDF report generation. Use consented, non-identifying demo footage only.
+Video not captured in current environment — no screen-recording/video-encoding tooling (e.g. ffmpeg) is available in this session, and the camera-detection pipeline itself needs a physical webcam that isn't available either. See [docs/gifs/demo.gif](../gifs/demo.gif) for a real, captured walkthrough of the dashboard instead.

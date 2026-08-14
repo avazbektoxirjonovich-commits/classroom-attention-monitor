@@ -14,6 +14,21 @@
 
 Bitta kamera oqimi uchta mustaqil signal manbasi — obyekt aniqlash, bosh burchagi va ko'z holati — orqali birlashtirilib, har bir talaba uchun e'tibor holatiga aylantiriladi, relyatsion bazaga yoziladi va jonli panelda ko'rsatiladi.
 
+## Demo
+
+![Demo](docs/gifs/demo.gif)
+
+Real ishlab turgan Streamlit panelidan (`streamlit run dashboard/streamlit_app.py`) yozib olingan, loyihaning mavjud lokal `data/classroom_monitor.db` va `data/sessions/live_state.json` fayllaridan foydalanib. **Kamera/aniqlash ekranlari (jonli bounding box'lar, uyqu/telefon hodisalari) yozib olinmadi** — bu safar fizik veb-kamera mavjud emas edi, va lokal bazada hech qanday aniqlash hodisasi qayd etilmagan (0 qator), faqat oldingi qo'lda test qilishdan qolgan sinxron "unknown" sessiya bor edi. Video yo'q: skrin-yozish vositasi ham mavjud emas.
+
+## Skrinshotlar
+
+| Xususiyat | Ko'rinish |
+|---|---|
+| Live Monitor paneli | ![Live Monitor](docs/screenshots/01-dashboard.png) |
+| Analitika (halol bo'sh holat — qayd etilgan hodisa yo'q) | ![Analitika](docs/screenshots/02-analytics.png) |
+| Hisobot generatori | ![Hisobotlar](docs/screenshots/03-reports.png) |
+| Talaba ro'yxatga olish | ![Talabalar](docs/screenshots/04-students.png) |
+
 ## Xususiyatlar — amalga oshirilgan
 
 - YOLOv8 asosida telefon aniqlash va kuzatish

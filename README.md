@@ -16,7 +16,18 @@ A single camera feed is fused across three independent signal sources — object
 
 ## Demo
 
-_Pending — see [docs/screenshots](docs/screenshots/), [docs/gifs](docs/gifs/)._
+![Demo](docs/gifs/demo.gif)
+
+Captured against the real running Streamlit dashboard (`streamlit run dashboard/streamlit_app.py`), reading the project's existing local `data/classroom_monitor.db` and `data/sessions/live_state.json`. **The camera/detection screens (live bounding boxes, sleep/phone-use events firing) could not be captured** — this pass had no physical webcam available, and the local database had no historical detection events logged (0 rows), only a synthetic in-memory "unknown" session used during earlier manual testing. No video: no screen-recording tooling available either.
+
+## Screenshots
+
+| Feature | Preview |
+|---|---|
+| Live Monitor dashboard | ![Live Monitor](docs/screenshots/01-dashboard.png) |
+| Analytics (honest empty state — no logged events) | ![Analytics](docs/screenshots/02-analytics.png) |
+| Report Generator | ![Reports](docs/screenshots/03-reports.png) |
+| Student registration | ![Students](docs/screenshots/04-students.png) |
 
 ## Features — implemented
 
