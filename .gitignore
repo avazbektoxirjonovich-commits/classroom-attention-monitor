@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Model weights — downloaded automatically by ultralytics on first run
+*.pt
+*.onnx
+
+# Generated / runtime data — never publish real student data
+data/students/*
+!data/students/.gitkeep
+data/sessions/*
+!data/sessions/.gitkeep
+data/exports/*
+!data/exports/.gitkeep
+data/*.db
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
